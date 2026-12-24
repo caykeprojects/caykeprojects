@@ -6,18 +6,24 @@
 
 <!-- TITLE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=8A4DB8&center=true&vCenter=true&width=600&lines=Dev+Full+Stack+em+Desenvolvimento;Bem-vindo+ao+meu+GitHub!;Transformando+ideias+em+código." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=8A4DB8&center=true&vCenter=true&width=600&lines=Dev+Full+Stack+em+Desenvolvimento;Bem-vindo+ao+meu+GitHub;Transformando+ideias+em+codigo" alt="Typing SVG"/>
 </div>
 
 ## **SOBRE MIM**
 
-> *"A tecnologia é melhor quando aproxima as pessoas."* — Matt Mullenweg
+> *"A tecnologia é melhor quando aproxima as pessoas."* 
 
-Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas** e aprofundando meus conhecimentos em **JavaScript, C, C++, C#, Git e GitHub**, com foco em **desenvolvimento web e desenvolvimento de software**.
+Sou formado em **Análise e Desenvolvimento de Sistemas pela UNINOVE** e estou desenvolvendo minha carreira na área de tecnologia, com foco em **Desenvolvimento Full Stack**.
 
-Tenho maior experiência com **HTML, CSS e JavaScript**, além de conhecimentos em **C#, Cloud**. Também venho estudando **APIs, bancos de dados e Inteligência Artificial**, buscando transformar o aprendizado em projetos práticos.
+Sou apaixonado por tecnologia, programação e por transformar ideias em soluções que facilitem o dia a dia das pessoas.
 
-Gosto de aprender na prática, criar projetos e explorar novas tecnologias. Meu objetivo é continuar evoluindo como desenvolvedor e conquistar minha primeira oportunidade profissional na área de tecnologia.
+Tenho conhecimentos em `Insominia`, `Python` e `React`, `SQL`, `MySQL` e `MongoDB`, insomminia além de estar aprofundando meus estudos em **desenvolvimento de APIs REST**.
+
+Também tive experiência como **Analista de Suporte Técnico Apple**, trabalhando diretamente com usuários, realizando diagnósticos e solucionando problemas relacionados a dispositivos e serviços Apple. Essa experiência contribuiu para desenvolver minhas habilidades de comunicação, resolução de problemas e entendimento das necessidades dos usuários.
+
+Durante minha formação, participei de projetos acadêmicos envolvendo desenvolvimento web, banco de dados, integração de sistemas e utilização de tecnologias em nuvem, como Azure.
+
+Sou curioso, gosto de aprender na prática e estou sempre buscando aprimorar minhas habilidades e conhecer novas tecnologias. Meu objetivo é evoluir como desenvolvedor e construir soluções que gerem impacto positivo.
 
 <br clear="right"/>
 

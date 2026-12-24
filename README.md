@@ -77,6 +77,37 @@ Sou curioso, gosto de aprender na prática e estou sempre buscando aprimorar min
   <img src="https://img.shields.io/badge/Claude-66298f?style=for-the-badge&logo=anthropic&logoColor=white"/>
 </div>
 </div>
-## 🌐 Redes Sociais:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9b111e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cayke-cardoso-vilani-santos-08b365292/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/cayke_cardoso_/)
+<table>
+  <tr>
+    <td valign="middle">
+
+### Um pouco mais sobre mim!
+
+Sou apaixonado pelo universo automotivo, especialmente por carros e motores.
+
+Gosto de entender como os motores funcionam, conhecer seus componentes e descobrir como cada peça trabalha em conjunto para gerar potência e desempenho.
+
+Tenho curiosidade por mecânica, engenharia automotiva e pelas tecnologias presentes nos veículos. 🚗⚙️
+
+  </tr>
+</table>
+</div>
+<h3 align="center">Estátisticas</h3>
+
+| ![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=caykeprojects&mode=daily&theme=midnight_purple&title_color=DA70D6&icon_color=EE82EE) | ![Repos per Language](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=caykeprojects&hide=Html&theme=midnight_purple) | ![Most Commit Language](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=caykeprojects&theme=midnight_purple) |
+| :-: | :-: | :-: |
+
+| ![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=caykeprojects&theme=midnight_purple) | ![GitHub Streak](https://streak-stats.demolab.com?user=caykeprojects&locale=pt_BR&mode=daily&theme=midnight_purple&hide_border=false&border_radius=5&order=3) |
+| :-: | :-: |
+
+---
+
+<p align="center">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExODU5YWZwZDBneTZ1eXU2b2xsNm92c3l3bzFoeXliYW05YWpxdTJqYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2XflxzGoMXkpe9bvyk8/giphy.gif" width="250px" alt="GIF gandalf" />
+</p>
+
+<br>
+
+<p align="center">
+  Obrigado por visitar meu perfil! 
+</p>

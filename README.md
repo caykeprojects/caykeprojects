@@ -96,8 +96,8 @@ Estou sempre buscando aprender coisas novas e evoluir! 💜
     <img src="https://img.shields.io/badge/LinkedIn-66298f?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="caykevilani64@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-66298f?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/Gmail-66298f?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>
 
 </table>

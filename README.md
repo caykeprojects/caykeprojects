@@ -31,11 +31,22 @@ Sou curioso, gosto de aprender na prática e estou sempre buscando aprimorar min
 
 <div align="center">
   
+  <p align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijubas/bijubas/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijubas/bijubas/pacman-output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/bijubas/bijubas/pacman-output/pacman-contribution-graph.svg">
-</picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/caykeprojects/caykeprojects/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/caykeprojects/caykeprojects/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pacman Contribution Graph"
+      src="https://raw.githubusercontent.com/caykeprojects/caykeprojects/output/pacman-contribution-graph.svg"
+    />
+  </picture>
+</p>
 
 <h3 align="center">Stacks Tecnológicas</h3>
 

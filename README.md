@@ -79,17 +79,27 @@ Sou curioso, gosto de aprender na prática e estou sempre buscando aprimorar min
 </div>
 <table>
   <tr>
-    <td valign="middle">
 
 ### Um pouco mais sobre mim!
 
-Sou apaixonado pelo universo automotivo, especialmente por carros e motores.
+Sou curioso e gosto de entender como as coisas funcionam!
 
-Gosto de entender como os motores funcionam, conhecer seus componentes e descobrir como cada peça trabalha em conjunto para gerar potência e desempenho.
+Também gosto muito de carros, motores e mecânica. 🚗
 
-Tenho curiosidade por mecânica, engenharia automotiva e pelas tecnologias presentes nos veículos. 🚗⚙️
+Estou sempre buscando aprender coisas novas e evoluir! 💜
 
-  </tr>
+
+### 📬 Fale comigo:
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/cayke-cardoso-vilani-santos-08b365292/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-66298f?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="caykevilani64@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-66298f?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
 </table>
 </div>
 <h3 align="center">Estátisticas</h3>

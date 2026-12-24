@@ -1,22 +1,12 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=ff1100&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8A4DB8&height=120&section=header"/>
+<img width="3456" height="1152" alt="Gemini_Generated_Image_b6ff075a9c261a02" src="https://github.com/user-attachments/assets/c7982e32-2532-454e-a202-78c1d2986951" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=9b111e&size=35&center=true&vCenter=true&width=1000&lines=Bem+Vindo+ao+Meu+GitHub+Meu+nome+é+Cayke+Vilani;E+sou+um+desenvolvedor+de+aplicações+Web;+:%29)](https://git.io/typing-svg) 
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=8A4DB8&size=35&center=true&vCenter=true&width=1000&lines=Bem+Vindo+ao+Meu+GitHub+Meu+nome+é+Cayke+Vilani;Dev+Full+Stack+em+Desenvolvimento;+%3A%29)
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/cayke-cardoso-vilani-santos-08b365292/">
-  <img 
-    src="https://img.shields.io/badge/LINKEDIN-9b111e?style=for-the-badge&logo=linkedin&logoColor=white" 
-    width="180"
-    style="border-radius: 12px;"
-  >
-</a>
-
-</div>
 
 <!-- TITLE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=9b111e&center=true&vCenter=true&width=600&lines=Dev+Front-End+em+Desenvolvimento;Where+data+tells+stories.;Insights+start+with+good+questions." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=IM+Fell+English+SC&size=26&pause=2000&color=8A4DB8&center=true&vCenter=true&width=600&lines=Dev+Full+Stack+em+Desenvolvimento;Bem-vindo+ao+meu+GitHub!;Transformando+ideias+em+código." alt="Typing SVG"/>
 </div>
 
 ## **SOBRE MIM**

@@ -1,5 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8A4DB8&height=120&section=header"/>
-<img width="3456" height="1152" alt="Gemini_Generated_Image_b6ff075a9c261a02" src="https://github.com/user-attachments/assets/c7982e32-2532-454e-a202-78c1d2986951" />
+<img width="3456" height="1152" alt="Gemini_Generated_Image_9715dc83932e7343" src="https://github.com/user-attachments/assets/9570beaf-425b-4d89-a871-133d33f6142d" />
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=8A4DB8&size=35&center=true&vCenter=true&width=1000&lines=Bem+Vindo+ao+Meu+GitHub+Meu+nome+é+Cayke+Vilani;Dev+Full+Stack+em+Desenvolvimento;+%3A%29)
 
@@ -13,17 +13,17 @@
 
 > *"A tecnologia é melhor quando aproxima as pessoas."* 
 
-Sou formado em **Análise e Desenvolvimento de Sistemas pela UNINOVE** e estou desenvolvendo minha carreira na área de tecnologia, com foco em **Desenvolvimento Full Stack**.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e estou desenvolvendo minha carreira na área de tecnologia, com foco em **Desenvolvimento Full Stack**.
 
 Sou apaixonado por tecnologia, programação e por transformar ideias em soluções que facilitem o dia a dia das pessoas.
 
 Tenho conhecimentos em `Insominia`, `Python` e `React`, `SQL`, `MySQL` e `MongoDB`, insomminia além de estar aprofundando meus estudos em **desenvolvimento de APIs REST**.
 
-Também tive experiência como **Analista de Suporte Técnico Apple**, trabalhando diretamente com usuários, realizando diagnósticos e solucionando problemas relacionados a dispositivos e serviços Apple. Essa experiência contribuiu para desenvolver minhas habilidades de comunicação, resolução de problemas e entendimento das necessidades dos usuários.
+Também tive experiência como **Analista de Suporte Técnico Apple**, e essa experiência contribuiu para desenvolver minhas habilidades de comunicação, resolução de problemas e entendimento das necessidades dos usuários.
 
 Durante minha formação, participei de projetos acadêmicos envolvendo desenvolvimento web, banco de dados, integração de sistemas e utilização de tecnologias em nuvem, como Azure.
 
-Sou curioso, gosto de aprender na prática e estou sempre buscando aprimorar minhas habilidades e conhecer novas tecnologias. Meu objetivo é evoluir como desenvolvedor e construir soluções que gerem impacto positivo.
+Sou curioso, gosto de aprender na prática e estou sempre buscando aprimorar minhas habilidades e conhecer novas tecnologias. Meu objetivo é evoluir na area e usar a tecnologia como ponte para entregar valor de verdade na ponta.
 
 <br clear="right"/>
 
